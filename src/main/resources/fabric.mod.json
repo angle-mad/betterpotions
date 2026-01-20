@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "betterpotions",
+  "version": "${version}",
+  "name": "BetterPotions",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/betterpotions/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "io.github.anglemad.betterpotions.client.BetterPotionsClient"
+    ],
+    "main": [
+      "io.github.anglemad.betterpotions.BetterPotions"
+    ]
+  },
+  "mixins": [
+    "betterpotions.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
